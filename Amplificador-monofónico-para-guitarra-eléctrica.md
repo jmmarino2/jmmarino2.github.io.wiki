@@ -1,1 +1,3 @@
-asdfasdf
+Se supone que aquí debería figurar una descripción sobre el diseño y construcción de un amplificador monofónico para guitarra eléctrica.
+
+Pero es que me da una pereza...
