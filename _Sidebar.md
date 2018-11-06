@@ -3,3 +3,4 @@
 + [02.-FOGHETE, un robot siguelíneas](https://github.com/jmmarino2/foghete/wiki)
 + [03.-SPINNAKER, un pedal de efectos para guitarra basado en el FV-1](https://github.com/jmmarino2/spinnaker/wiki)
 + [04.-Amplificador para guitarra](https://github.com/jmmarino2/guitaramp/wiki)
++ [05.-FOGHETINHO, otro robot siguelíneas](https://github.com/jmmarino2/foghetinho/wiki)
